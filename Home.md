@@ -1,3 +1,3 @@
 # Introduction
 
-[Serialization Vulnerabilities](SerializationVulnerabilities.md)
+[Serialization Vulnerabilities](Serialization-Vulnerabilities.md)
